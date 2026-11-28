@@ -1,5 +1,6 @@
 # Immigration Statistics Dashboard
 Repo link (GitHub): https://github.com/christodollars1-beep/WebDev-Final-project
+
 Live site (github.io): https://christodollars1-beep.github.io/WebDev-Final-project/
 
 A two-page web app that displays immigration statistics from the openimmigration.us open data API. It is built with HTML, Bootstrap 5, Bootstrap Icons, Chart.js and vanilla JavaScript.
@@ -17,7 +18,7 @@ A two-page web app that displays immigration statistics from the openimmigration
 - Navigates between pages with the navbar. The current page is highlighted.
 - Custom deep teal theme, with icons on each stat card and bold numbers.
 - Shows where the data came from and when it was last updated.
-- Read-aloud button on each page, using the browser's built-in speech feature.
+- Read-aloud button on each page. It reads the whole page, including every row of the trends table, using the browser's built-in speech feature.
 - Shows a loading spinner while data loads.
 - Handles errors gracefully: a red alert for failed requests, a blue message when no year matches, and a fallback message if the chart library fails to load.
 - Skips metadata fields using HIDDEN_KEYS.
@@ -26,7 +27,7 @@ A two-page web app that displays immigration statistics from the openimmigration
 1. Open the live site's index.html page (https://christodollars1-beep.github.io/WebDev-Final-project/).
 2. Use the navbar to switch between Overview and Yearly Trends.
 3. On the Yearly Trends page, type a year in the search box to filter the table and chart. The result count shows how many years match. Clear the box to show all years.
-4. Press "Read aloud" to hear the page's summary. Press it again to stop. The button is disabled in browsers that do not support speech.
+4. Press "Read aloud" to hear the whole page, including the table on Yearly Trends. Press it again to stop. The button is disabled in browsers that do not support speech.
 
 ## API
 - Endpoint 1: https://www.openimmigration.us/data/stats.json
@@ -51,7 +52,7 @@ A two-page web app that displays immigration statistics from the openimmigration
 - Overview shows the spinner first, then the stat cards with icons, the data snapshot line and the asylum chart.
 - Yearly Trends shows the chart and table, oldest year first. The 2026 row and point read "2026 (Partial Year)."
 - Typing 2023 filters the table and chart. Typing a year that does not exist (such as 1800) shows the blue message and an empty chart. Clearing the box restores all rows.
-- Read aloud speaks the page summary on both pages and the button can stop it.
+- Read aloud speaks the whole page on both pages (the table rows on Yearly Trends) and the button can stop it.
 - Layout is checked at phone width (about 375px) with no horizontal scrolling.
 - Failed requests show the red alert. Turning off the network or blocking the API URL in browser dev tools tests this.
 
